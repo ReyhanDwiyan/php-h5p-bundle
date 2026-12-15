@@ -1,0 +1,7 @@
+{
+  "name": "local/php-h5p-bundle",
+  "description": "PHP utilities and browser assets for H5P packages",
+  "type": "library",
+  "require": { "php": ">=8.1", "ext-json": "*", "ext-zip": "*" },
+  "autoload": { "psr-4": { "PhpH5PBundle\\": "src/" } }
+}
